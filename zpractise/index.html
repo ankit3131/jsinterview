@@ -262,6 +262,58 @@
 // count:- 3
 
 
+// const arr = [-2, 1, -3, 4, -1, 2, 1, -5, 4];
+// let max = 0;
+// let sum = 0;
+// let arr1 = [];
+// for(let i=0;i<arr.length;i++) {
+//   debugger;
+//   for(let j=i+1;j<arr.length;j++) {
+//     debugger;
+//     if(arr[i] + arr[j] > max) {
+//       sum = arr[i] + arr[j];
+// // arr1.push(sum)
+//     }
+//   }
+// }
+// console.log(sum);
+
+// const arr = [-2, 1, -3, 4, -1, 2, 1, -5, 4];
+
+// let currentSum = arr[0];
+// let maxSum = arr[0];
+
+// for (let i = 1; i < arr.length; i++) {
+// debugger;
+//   // Step 1: Decide whether to start a new subarray
+//   // or continue the current subarray
+
+
+//   // Step 2: Update maxSum
+
+// }
+
+// console.log(maxSum);
+
+
+const arr = [1, 2, 4, 6, 8];
+let missing = [];
+let num = 1;
+for(let i=0;i<arr.length;i++) {
+    debugger;
+if(arr[i] !== num) {
+    debugger;
+  missing.push(num)
+  num++
+  i--;
+}
+else {
+num++;
+}
+}
+console.log(missing)
+
+
     </script>
 </body>
 </html>

@@ -806,15 +806,98 @@
 
 // output:- 30
 
-const arr = [40, 20, 5, 30, 15];
-let min = 0;
+// const arr = [40, 20, 5, 30, 15];
+// let min = 0;
 
-for(let i=0;i<arr.length;i++) {
-  debugger;
-    if(min < arr[i])
- {
-min = arr[i]
-}
-}
-console.log(min);
+// for(let i=0;i<arr.length;i++) {
+//   debugger;
+//     if(min < arr[i])
+//  {
+// min = arr[i]
+// }
+// }
+// console.log(min);
 // Expected output: 5
+
+// const arr = [1, 2, 3, 2, 4, 5, 1, 6];
+// let count = 1;
+// let arr1 = [];
+// for(let i=0;i<=arr.length;i++) {
+//   for(let j=i+1;j<arr.length;j++) {
+//     debugger;
+//     if(arr[i] === arr[j]) {
+// arr1.push(arr[i])
+// break;
+//     }
+//   }
+// }
+// let reverse = arr1.reverse();
+// console.log(reverse);
+// Expected output: [2, 1]
+
+
+// const arr = [2, 4, 3, 5, 7, 8, 1];
+// const target = 9;
+// let arr1 = [];
+// for(let i=0;i<arr.length;i++) {
+//   let chunk = [];
+//   for(let j=i+1;j<arr.length;j++) {
+//     if(arr[i] + arr[j] === 9) {
+// chunk.push(arr[i] , arr[j])
+//     }
+//   }
+//   if(chunk.length !== 0) {
+//   arr1.push(chunk)
+//   }
+// }
+// console.log(arr1);
+
+// Expected pairs:
+// [2, 7]
+// [4, 5]
+// [8, 1]
+
+// const arr = [100, 4, 200, 1, 3, 2];
+// let temp;
+// for(let i=0;i<arr.length;i++) {
+//   for(let j=i+1;j<arr.length;j++) {
+// if(arr[i] > arr[j]) {
+//  temp = arr[i]
+//  arr[i] = arr[j];
+//  arr[j] = temp;
+// }
+//   }
+// }
+// console.log(arr);
+
+// let count = [];
+// let max = 1;
+
+// for(let i=0;i<arr.length-1;i++) {
+//   if(arr[i] === max) {
+//     count.push(arr[i])
+//     max++;
+//   }
+// }
+// console.log(count.length)
+
+// Expected output: 4
+// Sequence: 1, 2, 3, 4
+
+
+// Expected output: 6
+// Subarray: [4, -1, 2, 1]
+
+
+const arr = [1, 2, 4, 6, 8];
+let missing = [];
+let num = 1;
+for(let i=0;i<arr.length;i++) {
+if(arr[i] !== num) {
+  missing.push(num)
+
+}
+num++;
+}
+console.log(missing)
+// Expected output: [3, 5, 7]
