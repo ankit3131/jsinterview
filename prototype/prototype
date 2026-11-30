@@ -1,1 +1,7 @@
-prototype is a 
+prototype is a one object to other object refrence to prototype
+
+let user = {
+name:"Ankit",
+}
+
+console.log(user.name);
