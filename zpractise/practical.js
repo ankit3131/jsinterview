@@ -889,15 +889,31 @@
 // Subarray: [4, -1, 2, 1]
 
 
-const arr = [1, 2, 4, 6, 8];
-let missing = [];
-let num = 1;
-for(let i=0;i<arr.length;i++) {
-if(arr[i] !== num) {
-  missing.push(num)
+// const arr = [1, 2, 4, 6, 8];
+// let missing = [];
+// let num = 1;
+// for(let i=0;i<arr.length;i++) {
+// if(arr[i] !== num) {
+//   missing.push(num)
 
-}
-num++;
-}
-console.log(missing)
+// }
+// num++;
+// }
+// console.log(missing)
 // Expected output: [3, 5, 7]
+
+const arr = [1, 2, 3, 4, 5];
+const k = 2;
+let arr1 = [];
+let arr2 = [];
+for(let i=0;i<arr.length;i++) {
+  if(i < arr.length - 2) {
+arr1.push(arr[i])
+  }
+  else {
+    arr2.push(arr[i])
+  }
+}
+
+let reverse = [...arr2 , ...arr1];
+console.log(reverse);
