@@ -7,7 +7,6 @@
 // console.log(child === user)
 // console.log(Object.getPrototypeOf(child) === user)
 
-<<<<<<< Updated upstream
 // const parent = {
 //     age: 28
 // };
@@ -47,38 +46,61 @@
 // "Hello" , because this property self parent
 //  true , this property not inherited but own property
 
-const parent = {
-    city: "Noida"
-};
+// const parent = {
+//     city: "Noida"
+// };
 
-const child = Object.create(parent);
+// const child = Object.create(parent);
 
-child.city = "Delhi";
+// child.city = "Delhi";
 
-console.log(child.city);
-console.log(parent.city);
-console.log(child.hasOwnProperty("city"));
+// console.log(child.city);
+// console.log(parent.city);
+// console.log(child.hasOwnProperty("city"));
 
 // Delhi , this was change value in child
 // Noida , this value not changes on self value from parent
 // true , actually this value changed child.city = "delhi" so condtion will be true
-=======
-// output:- false , console.log(child === user) becuase diffrent refrence note:- (let child === user) true same refrence.
-// ouput:- true , console.log(Object.getPrototypeOf(child) === user) this protoype child points refernce object
 
-const user = {
-    name: "Ankit"
-};
+// const parent = {
+//     city: "Noida"
+// };
 
-const child = Object.create(user);
+// const child = Object.create(parent);
 
-child.city = "Noida";
+// child.city = "Delhi";
 
-console.log(child.hasOwnProperty("name"));
-console.log(child.hasOwnProperty("city"));
-console.log("name" in child);
+// delete child.city;
 
-// true diffrent object but same propoerty
-// true same propoerty
-// not clear
->>>>>>> Stashed changes
+// console.log(child.city);
+// console.log(child.hasOwnProperty("city"));
+
+// "Noida" , becuase i have delete child.city
+// "False" , becuase delete was remove will be target parents
+
+// const user = {
+//     name: "Ankit"
+// };
+
+// const employee = {
+//     salary: 45000
+// };
+
+// Object.setPrototypeOf(employee, user);
+
+// console.log(employee.salary);
+// console.log(employee.name);
+// console.log(Object.getPrototypeOf(employee) === user);
+
+// output:- 45000
+// "Ankit"
+// true , becuase this get property was show
+
+function user(user , name) {
+    this.names = name;
+    this.users = user
+}
+const user1 = new user("Ankit" , "Noida")
+console.log(user1);
+
+// User { name: "Ankit", city: "Noida" }
