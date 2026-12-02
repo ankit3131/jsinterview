@@ -7,6 +7,7 @@
 // console.log(child === user)
 // console.log(Object.getPrototypeOf(child) === user)
 
+<<<<<<< Updated upstream
 // const parent = {
 //     age: 28
 // };
@@ -61,3 +62,23 @@ console.log(child.hasOwnProperty("city"));
 // Delhi , this was change value in child
 // Noida , this value not changes on self value from parent
 // true , actually this value changed child.city = "delhi" so condtion will be true
+=======
+// output:- false , console.log(child === user) becuase diffrent refrence note:- (let child === user) true same refrence.
+// ouput:- true , console.log(Object.getPrototypeOf(child) === user) this protoype child points refernce object
+
+const user = {
+    name: "Ankit"
+};
+
+const child = Object.create(user);
+
+child.city = "Noida";
+
+console.log(child.hasOwnProperty("name"));
+console.log(child.hasOwnProperty("city"));
+console.log("name" in child);
+
+// true diffrent object but same propoerty
+// true same propoerty
+// not clear
+>>>>>>> Stashed changes
