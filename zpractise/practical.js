@@ -902,18 +902,19 @@
 // console.log(missing)
 // Expected output: [3, 5, 7]
 
-const arr = [1, 2, 3, 4, 5];
-const k = 2;
-let arr1 = [];
-let arr2 = [];
-for(let i=0;i<arr.length;i++) {
-  if(i < arr.length - 2) {
-arr1.push(arr[i])
-  }
-  else {
-    arr2.push(arr[i])
-  }
-}
+// const arr = [1, 2, 3, 4, 5];
+// const k = 2;
+// let arr1 = [];
+// let arr2 = [];
+// for(let i=0;i<arr.length;i++) {
+//   if(i < arr.length - 2) {
+// arr1.push(arr[i])
+//   }
+//   else {
+//     arr2.push(arr[i])
+//   }
+// }
 
-let reverse = [...arr2 , ...arr1];
-console.log(reverse);
+// let reverse = [...arr2 , ...arr1];
+// console.log(reverse);
+
