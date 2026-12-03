@@ -96,11 +96,24 @@
 // "Ankit"
 // true , becuase this get property was show
 
-function user(user , name) {
-    this.names = name;
-    this.users = user
-}
-const user1 = new user("Ankit" , "Noida")
-console.log(user1);
+// function user(user , name) {
+//     this.names = name;
+//     this.users = user
+// }
+// const user1 = new user("Ankit" , "Noida")
+// console.log(user1);
 
 // User { name: "Ankit", city: "Noida" }
+
+function User(name) {
+    this.name = name;
+
+    this.greet = function() {
+        return "Hello " + this.name;
+    };
+}
+
+const user1 = new User("Ankit");
+const user2 = new User("Rahul");
+
+console.log(user1.greet === user2.greet);
