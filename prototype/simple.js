@@ -105,15 +105,29 @@
 
 // User { name: "Ankit", city: "Noida" }
 
-function User(name) {
-    this.name = name;
+// function User(name) {
+//     this.name = name;
 
-    this.greet = function() {
-        return "Hello " + this.name;
-    };
+//     this.greet = function() {
+//         return "Hello " + this.name;
+//     };
+// }
+
+// const user1 = new User("Ankit");
+// const user2 = new User("Rahul");
+
+// console.log(user1.greet === user2.greet);
+
+// true
+
+function getDetails(name , salary , department) {
+this.name = name;
+this.salary = salary;
+this.department = department;
 }
 
-const user1 = new User("Ankit");
-const user2 = new User("Rahul");
+const user1 = new getDetails("Ankit" , 45000 ,"Frontend")
+const user2 = new getDetails("Rahul" , 50000 ,"Backend")
 
-console.log(user1.greet === user2.greet);
+console.log(user1);
+console.log(user2)
