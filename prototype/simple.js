@@ -2,7 +2,7 @@
 // name : "Ankit",
 // }
 // let child = Object.create(user);
-// console.log(child.name)
+// // console.log(child.name)
 
 // console.log(child === user)
 // console.log(Object.getPrototypeOf(child) === user)
@@ -120,14 +120,67 @@
 
 // true
 
-function getDetails(name , salary , department) {
-this.name = name;
-this.salary = salary;
-this.department = department;
+// function Employee(name , salary , department) {
+// this.name = name;
+// this.salary = salary;
+// this.department = department;
+// }
+
+// const user1 = new Employee("Ankit" , 45000 ,"Frontend")
+// const user2 = new Employee("Rahul" , 50000 ,"Backend")
+
+// Employee.prototype.getDetails = function() {
+//     return `${this.name} - ${this.salary} - ${this.department}`
+// }
+// console.log(user1.getDetails());
+// console.log(user2.getDetails());
+
+// const getDetails =  Object.create(Employee);
+// console.log(Object.getPrototypeOf(getDetails) === Employee);
+
+// getDetails { name: 'Ankit', salary: 45000, department: 'Frontend' }
+// getDetails { name: 'Rahul', salary: 50000, department: 'Backend' }
+// true
+
+// function Employee(name) {
+//     this.name = name
+// }
+
+// let user1 = new Employee("Ankit");
+
+// let user2 = new Employee("Rahul");
+
+// Employee.prototype.getName = function() {
+//     return this.name
+// }
+// console.log(user1.getName() === user2.getName());
+// console.log(user1.hasOwnProperty("getName"));
+
+// console.log(user1.hasOwnProperty("name"));
+
+// output:- 
+// false , Diffrent returned names
+// false , this inhertaince but not object refrence diffrent
+// true , this own property 
+
+
+function Employee(name) {
+    this.name = name;
 }
 
-const user1 = new getDetails("Ankit" , 45000 ,"Frontend")
-const user2 = new getDetails("Rahul" , 50000 ,"Backend")
+Employee.prototype.company = "OpenAI";
 
-console.log(user1);
-console.log(user2)
+const user1 = new Employee("Ankit");
+const user2 = new Employee("Rahul");
+
+user1.company = "Google";
+
+console.log(user1.company);
+console.log(user2.company);
+console.log(Employee.prototype.company);
+console.log(user1.hasOwnProperty("company"));
+
+// google , because change own refrenced
+// OpenAI , chain prototype and undefined
+// OpenAI 
+// true , own user property
