@@ -296,24 +296,78 @@
 // console.log(maxSum);
 
 
-const arr = [1, 2, 4, 6, 8];
-let missing = [];
-let num = 1;
-for(let i=0;i<arr.length;i++) {
-    debugger;
-if(arr[i] !== num) {
-    debugger;
-  missing.push(num)
-  num++
-  i--;
-}
+// const arr = [1, 2, 4, 6, 8];
+// let missing = [];
+// let num = 1;
+// for(let i=0;i<arr.length;i++) {
+//     debugger;
+// if(arr[i] !== num) {
+//     debugger;
+//   missing.push(num)
+//   num++
+//   i--;
+// }
+// else {
+// num++;
+// }
+// }
+// console.log(missing)
+
+// const arr = [10, 30, 20, 50, 40, 50];
+// let first = null;
+// let second = null;
+// let three = null;
+
+// for(let i=0;i<arr.length;i++) {
+//   if(arr[i] > first) {
+//     debugger;
+//     three = second
+//     second = first;
+//     first = arr[i]
+//   }
+//   else if(arr[i] > second && arr[i] !== first){
+//     three = second;
+//  second = arr[i];
+// }
+// }
+
+// console.log(three)
+// output:- 30
+let arr = [4, 5, 1, 2, 1, 4, 5];
+let obj = {};
+for(let i=0;i<arr.length;i++)    {
+   if(!obj[arr[i]]) {    
+    obj[arr[i]] = 1;
+} 
 else {
-num++;
+  obj[arr[i]]++;
 }
 }
-console.log(missing)
+Object.entries(obj).forEach(([key, value]) => {
+  if(value === 1) {
+    console.log(key)
+  }
+});
+// let value = Object.values(obj)
+// for(let i=0;i<value.length;i++) {
+//     debugger;
+//     if(value[i] === 1) {
+//         let keys = Object.keys(obj);
+//         console.log(value[i].keys)
+//     }
+// }
 
+// console.log(value)
+// console.log(obj.length);
+// for(let i= 0;i<obj.length;i++) {
+//     debugger;
+//   if(Object.values(obj[i]) === 1) {
+//   debugger;
+// console.log(Object.keys(obj))
+// }
+// }
 
+// console.log(obj)
     </script>
 </body>
 </html>

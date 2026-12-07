@@ -918,3 +918,84 @@
 // let reverse = [...arr2 , ...arr1];
 // console.log(reverse);
 
+
+// const array = [10, 30, 20, 50, 40, 50];
+// let set = new Set(array)
+// let arr = [...set];
+// let temp;
+// // console.log(arr)
+// for(let i=0;i<arr.length;i++){
+//   for(let j=i+1;j<arr.length;j++){
+// if(arr[i] < arr[j]) {
+// temp = arr[i]
+// arr[i] = arr[j]
+// arr[j] = temp;
+// }
+//   }
+// }
+
+// console.log(arr[2])
+// output:-30
+
+// const arr = [10, 30, 20, 50, 40, 50];
+// let first = null;
+// let second = null;
+// let three = null;
+
+// for(let i=0;i<arr.length;i++) {
+//   if(arr[i] > first) {
+//     debugger;
+//     second = first;
+//     first = arr[i]
+//   }
+
+    
+
+// }
+// console.log(second)
+// console.log(first);
+
+// outpuy:- [30]
+
+// const a = [1, 2, 3, 4, 5];
+// const b = [3, 4, 5, 6, 7];
+// const arr = [];
+// for(let i=0;i<a.length;i++) {
+//   for(let j=0;j<b.length;j++) {
+// if(a[i] === b[j]) {
+//   arr.push(b[j]) 
+// }
+//   }
+// }
+// console.log(arr);
+// Output: [3, 4, 5]
+
+// const a = [1,2,3,4,5];
+// const b = [3,4,5,6,7];
+// const arr = [];
+// for(let i=0;i<a.length;i++) {
+//   if(b.includes(a[i])) {
+// arr.push(a[i])
+//   } 
+// }
+// console.log(arr);
+
+let arr = [4, 5, 1, 2, 1, 4, 5];
+let obj = {};
+let count = 0;
+for(let i=0;i<arr.length;i++)    {
+   if(!obj[arr[i]]) {
+    count = 1;
+     obj[arr[i]] = 1;
+} 
+else {
+    count = 1;
+    count = count + 1;
+  obj[arr[i]] = count++;
+}
+}
+Object.entries(obj).forEach(([key, value]) => {
+  if(value === 1) {
+    console.log(key)
+  }
+});
