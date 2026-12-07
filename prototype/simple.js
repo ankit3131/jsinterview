@@ -164,23 +164,93 @@
 // true , this own property 
 
 
-function Employee(name) {
-    this.name = name;
-}
+// function Employee(name) {
+//     this.name = name;
+// }
 
-Employee.prototype.company = "OpenAI";
+// Employee.prototype.company = "OpenAI";
 
-const user1 = new Employee("Ankit");
-const user2 = new Employee("Rahul");
+// const user1 = new Employee("Ankit");
+// const user2 = new Employee("Rahul");
 
-user1.company = "Google";
+// user1.company = "Google";
 
-console.log(user1.company);
-console.log(user2.company);
-console.log(Employee.prototype.company);
-console.log(user1.hasOwnProperty("company"));
+// console.log(user1.company);
+// console.log(user2.company);
+// console.log(Employee.prototype.company);
+// console.log(user1.hasOwnProperty("company"));
 
 // google , because change own refrenced
 // OpenAI , chain prototype and undefined
 // OpenAI 
 // true , own user property
+
+const company = {
+    companyName: "OpenAI",
+    location: "USA"
+};
+
+const department = Object.create(company);
+
+department.departmentName = "Engineering";
+
+const employee = Object.create(department);
+
+employee.name = "Ankit";
+
+console.log(employee.name);
+console.log(employee.departmentName);
+console.log(employee.companyName);
+console.log(employee.location);
+
+console.log(employee.hasOwnProperty("companyName"));
+console.log("companyName" in employee);
+
+// "Ankit" , own property
+// "Engineering" , inhertiance poprerty
+// "OpenAI" , inhertiance poprerty
+// "USA" , inhertiance poprerty
+// "False" , not own property
+// "True" , access property
+
+function Employee(name, salary) {
+    this.name = name;
+    this.salary = salary;
+}
+
+Employee.prototype.getDetails = function() {
+    return `${this.name} earns ${this.salary}`;
+};
+
+function Manager(name, salary, department) {
+    Employee.call(this, name, salary);
+    this.department = department;
+}
+
+Manager.prototype = Object.create(Employee.prototype);
+
+Manager.prototype.constructor = Manager;
+
+Manager.prototype.getDepartment = function() {
+    return this.department;
+};
+
+const manager1 = new Manager("Ankit", 60000, "Frontend");
+
+console.log(manager1.name);
+console.log(manager1.salary);
+console.log(manager1.department);
+console.log(manager1.getDetails());
+console.log(manager1.getDepartment());
+
+console.log(manager1 instanceof Manager);
+console.log(manager1 instanceof Employee);
+console.log(manager1.hasOwnProperty("getDetails"));
+
+// "Ankit" , directly access
+// 60000 , directly access
+// "Frontend" , directly access
+// "Ankit" earn "60000" , inside access
+// "Frontend" , Manager shared protoype
+// instanof not understand
+// "False" , own directly not an own
