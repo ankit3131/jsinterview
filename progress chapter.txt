@@ -1,0 +1,13 @@
+Priority	Topic	Status
+1	Async/Await	Next
+2	Try/Catch/Finally	To revise
+3	Promise.all() vs allSettled()	To revise
+4	this keyword	Completed
+5	call(), apply(), bind()	Completed
+6	Prototypes and inheritance	Completed
+7	Hoisting and Temporal Dead Zone	Pending
+8	Event delegation and bubbling	Pending
+9	Shallow copy vs deep copy	Pending
+10	LocalStorage, SessionStorage, Cookies	Pending
+11	ES6+ features	Pending
+12	JavaScript coding machine tests	Ongoing

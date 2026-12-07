@@ -1,0 +1,11 @@
+// -- Hoisting in js when are varabale , function during excute phase before excute code.
+
+console.log(a);
+console.log(b);
+
+var a = 10;
+let b = 20;
+
+// output:- var is a hosited  , let and const hoisted but Tempariol death zone(TDZ).
+// undeifined , RefrenceError
+
