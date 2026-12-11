@@ -1013,31 +1013,85 @@
 // }
 // Output: [[1,6], [2,5], [3,4]]
 
-const arr = [10, 5, 12, 3, 55, 4, 11];
-let total = [];
-let arr2 = [];
-  debugger;
-  let num = 3;
-  let count = 0;
- let arr1 = arr.sort((a,b) =>   a - b)
-for(let i=0;i<arr1.length;i++) {    
+// const arr = [10, 5, 12, 3, 55, 4, 11];
+// let total = [];
+// let arr2 = [];
+//   debugger;
+//   let num = 3;
+//   let count = 0;
+//  let arr1 = arr.sort((a,b) =>   a - b)
+// for(let i=0;i<arr1.length;i++) {    
   
-  if(arr[i] === arr[i+1] - 1) {
-total.push(arr[i]);
+//   if(arr[i] === arr[i+1] - 1) {
+// total.push(arr[i]);
+//   }
+//   else {
+//    total.push(arr[i])
+//    arr2.push(total)
+//     total = [];
+//   }
+// }
+// console.log(arr2);
+
+// for(let i=0;i<arr2.length;i++) {
+//     debugger;
+// if(arr2[i].length > 0){
+// count = arr2.length;
+// }
+// }
+// console.log(count);
+
+/////////////////3
+
+// const arr = [2, 5, 3, 8, 1];
+// let first = -Infinity;
+// let second =   
+// let arr1 = [];
+// for(let i=0;i<arr.length;i++) {
+//   if(arr[i] > first) {
+//     second = first;
+//     first = arr[i];
+//   }
+//   else if(arr[i] < second) {
+//     second = arr[i];
+//   }
+  
+// }
+// console.log(first * second);
+
+// output:- 40
+
+// const arr = [2, 5, 3, 8, 1];
+// let first = 0;
+// let second = 0;
+// for(let i=0;i<arr.length;i++) {
+//   debugger;
+//   if(arr[i] > arr[i+1]) {
+//     second = first; 
+// first = arr[i]
+//   }
+
+//   else if(arr[i]<arr[i+1] && first >= second ) {
+//      debugger;
+// second = arr[i]
+//   }
+// }
+// console.log(first * second)
+
+// output:- 40
+
+
+const arr = [1, 2, 3, 4, 5, 6];
+let odd = [];
+let even = [];
+
+for(let i=0;i<arr.length;i++) {
+  if(arr[i] % 2 === 0 ) {
+    even.push(arr[i])
   }
   else {
-   total.push(arr[i])
-   arr2.push(total)
-    total = [];
+    odd.push(arr[i])
   }
 }
-console.log(arr2);
-
-for(let i=0;i<arr2.length;i++) {
-    debugger;
-if(arr2[i].length > 0){
-count = arr2.length;
-}
-}
-console.log(count);
-
+console.log(even)
+console.log(odd)

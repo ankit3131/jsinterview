@@ -371,33 +371,51 @@
 
 
 
-const arr = [10, 5, 12, 3, 55, 4, 11];
-let total = [];
-let arr2 = [];
-  debugger;
-  let num = 3;
-  let count = 0;
- let arr1 = arr.sort((a,b) =>   a - b)
-for(let i=0;i<arr1.length;i++) {    
+// const arr = [10, 5, 12, 3, 55, 4, 11];
+// let total = [];
+// let arr2 = [];
+//   debugger;
+//   let num = 3;
+//   let count = 0;
+//  let arr1 = arr.sort((a,b) =>   a - b)
+// for(let i=0;i<arr1.length;i++) {    
   
-  if(arr[i] === arr[i+1] - 1) {
-total.push(arr[i]);
-  }
-  else {
-   total.push(arr[i])
-   arr2.push(total)
-    total = [];
-  }
-}
-console.log(arr2);
+//   if(arr[i] === arr[i+1] - 1) {
+// total.push(arr[i]);
+//   }
+//   else {
+//    total.push(arr[i])
+//    arr2.push(total)
+//     total = [];
+//   }
+// }
+// console.log(arr2);
 
-for(let i=0;i<arr2.length;i++) {
-    debugger;
-if(arr2[i].length > 0){
-count = arr2.length;
+// for(let i=0;i<arr2.length;i++) {
+//     debugger;
+// if(arr2[i].length > 0){
+// count = arr2.length;
+// }
+// }
+// console.log(count);
+
+
+const arr = [2, 5, 3, 8, 1];
+let first = 0;
+let second = 0;
+for(let i=0;i<arr.length;i++) {
+  debugger;
+  if(arr[i] > arr[i+1]) {  
+    second = first; 
+first = arr[i]
+  }
+
+  else if(arr[i]<arr[i+1] && first >= second) {
+     debugger;
+second = arr[i]
+  }
 }
-}
-console.log(count);
+console.log(first * second)
 
 
 
