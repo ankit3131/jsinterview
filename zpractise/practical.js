@@ -980,22 +980,64 @@
 // }
 // console.log(arr);
 
-let arr = [4, 5, 1, 2, 1, 4, 5];
-let obj = {};
-let count = 0;
-for(let i=0;i<arr.length;i++)    {
-   if(!obj[arr[i]]) {
-    count = 1;
-     obj[arr[i]] = 1;
-} 
-else {
-    count = 1;
-    count = count + 1;
-  obj[arr[i]] = count++;
-}
-}
-Object.entries(obj).forEach(([key, value]) => {
-  if(value === 1) {
-    console.log(key)
+// let arr = [4, 5, 1, 2, 1, 4, 5];
+// let obj = {};
+// let count = 0;
+// for(let i=0;i<arr.length;i++)    {
+//    if(!obj[arr[i]]) {
+//     count = 1;
+//      obj[arr[i]] = 1;
+// } 
+// else {
+//     count = 1;
+//     count = count + 1;
+//   obj[arr[i]] = count++;
+// }
+// }
+// Object.entries(obj).forEach(([key, value]) => {
+//   if(value === 1) {
+//     console.log(key)
+//   }
+// });
+
+// output:-2
+
+// const arr = [1, 2, 3, 4, 5, 6];
+// const target = 7;
+// let arr1 = [];
+// let count = arr[0];
+// for(let i=i+1;i<arr.length;i++) {
+//   if(arr[i] === count) {
+
+//   }
+// }
+// Output: [[1,6], [2,5], [3,4]]
+
+const arr = [10, 5, 12, 3, 55, 4, 11];
+let total = [];
+let arr2 = [];
+  debugger;
+  let num = 3;
+  let count = 0;
+ let arr1 = arr.sort((a,b) =>   a - b)
+for(let i=0;i<arr1.length;i++) {    
+  
+  if(arr[i] === arr[i+1] - 1) {
+total.push(arr[i]);
   }
-});
+  else {
+   total.push(arr[i])
+   arr2.push(total)
+    total = [];
+  }
+}
+console.log(arr2);
+
+for(let i=0;i<arr2.length;i++) {
+    debugger;
+if(arr2[i].length > 0){
+count = arr2.length;
+}
+}
+console.log(count);
+
