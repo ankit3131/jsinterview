@@ -1081,17 +1081,80 @@
 // output:- 40
 
 
-const arr = [1, 2, 3, 4, 5, 6];
-let odd = [];
-let even = [];
+// const arr = [1, 2, 3, 4, 5, 6];
+// let odd = [];
+// let even = [];
 
-for(let i=0;i<arr.length;i++) {
-  if(arr[i] % 2 === 0 ) {
-    even.push(arr[i])
+// for(let i=0;i<arr.length;i++) {
+//   if(arr[i] % 2 === 0 ) {
+//     even.push(arr[i])
+//   }
+//   else {
+//     odd.push(arr[i])
+//   }
+// }
+// console.log(even)
+// console.log(odd)
+
+
+// const arr = [3, 4, -1, 1];
+// let missing;
+// let count = 0;
+// for(let i=0;i<arr.length;i++) {
+//   if(arr[i] > arr[i+1]) {
+// let temp = arr[i]
+// arr[i] = arr[i + 1];
+// arr[i+1] = temp;
+// i = -1;
+//   }
+// }
+// for(let i=0;i<arr.length;i++) {
+//   debugger;
+//   if (arr[i] === count) {
+//     count++;
+//   } else if (arr[i] > count) {
+//     break; // Found the gap
+//   }
+// }
+
+// console.log(arr)
+
+// 2
+
+// let star = '*';
+// let num = 5;
+// for(let i=1;i<=5;i++) {
+//   debugger;
+//   for(let j=1;j<=i;j++)
+// {
+//   debugger;
+// console.log(`${star}\n`)
+// }
+// }
+
+for(let i=0;i<=5;i++) {
+  debugger;
+  let count = "";
+  for(let j=1;j<i;j++) {
+    debugger;
+count += j;
   }
-  else {
-    odd.push(arr[i])
-  }
+  console.log(count);
+
 }
-console.log(even)
-console.log(odd)
+
+// ouput:-
+
+// 1
+// 12
+// 123
+// 1234
+
+
+
+
+//     *
+//    ***
+//   *****
+//  *******
+// *********
