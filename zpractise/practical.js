@@ -1096,6 +1096,7 @@
 // console.log(even)
 // console.log(odd)
 
+<<<<<<< Updated upstream
 
 // const arr = [3, 4, -1, 1];
 // let missing;
@@ -1158,3 +1159,22 @@ count += j;
 //   *****
 //  *******
 // *********
+=======
+var x = 10;
+function demo() {
+  console.log(x);
+
+  var x = 20;
+
+  function x() {
+    console.log("Function X");
+  }
+
+  console.log(x);
+}
+
+demo();
+console.log(x);
+
+// 
+>>>>>>> Stashed changes
