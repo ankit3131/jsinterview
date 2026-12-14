@@ -1,0 +1,35 @@
+<!-- eventbubling is when ara click child element to updward to parent elment work -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="first">
+<div class="second">
+<div class="third">
+    <button>click</button>
+</div>
+</div>
+</div>
+<script>
+    let first = document.querySelector(".first");
+    let second = document.querySelector(".second")
+    let third = document.querySelector(".third")
+    first.addEventListener("click",() => {
+        console.log("first click")
+    })
+     second.addEventListener("click", () => {
+         console.log("second click")
+    })
+     third.addEventListener("click", () => {
+       console.log("third click")
+    })
+</script>
+</body>
+</html>
+
+<!-- output third click , second click , first click (when are click) -->
