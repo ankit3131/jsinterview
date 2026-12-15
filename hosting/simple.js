@@ -1,17 +1,17 @@
 // 1
-greet();
+// greet();
 
-var greet = function() {
-    console.log("Hello Ankit");
-};
+// var greet = function() {
+//     console.log("Hello Ankit");
+// };
 
-// output:- typeerror , var is hosited but undeifined will be output error typeerror;
+// // output:- typeerror , var is hosited but undeifined will be output error typeerror;
 
-greet()
+// greet()
 
-let greet = function() {
-    console.log("Hello Ankit")
-}
+// let greet = function() {
+//     console.log("Hello Ankit")
+// }
 
 // output:- Reffrence error , greet is hosited but temparel dead zone(tdz). 
 
@@ -84,3 +84,22 @@ let greet = function() {
 // 20 , before varable declare and then 20
 // 10 , golbal scope so will be print
 
+
+var a = 10;
+
+function demo() {
+  console.log(a);
+
+  function a() {
+    return 50;
+  }
+
+  console.log(typeof a);
+
+  a = 30;
+
+  console.log(a);
+}
+
+demo();
+console.log(a);

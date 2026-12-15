@@ -1,0 +1,27 @@
+<!-- eventDelgation is one addeventListener and multipale child element access property -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="grandparent">
+    <li>Home</li>
+    <li>About</li>
+    <li>Contact</li>
+    <button>click</button>
+    </div>
+    <script>
+        let grandparent = document.querySelector(".grandparent")
+        let li = document.querySelectorAll("li")
+
+        grandparent.addEventListener("click" , ()=> {
+            if(li === li) {
+                console.log(li);
+            }
+        })
+    </script>
+</body>
+</html>

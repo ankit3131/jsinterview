@@ -1,0 +1,35 @@
+<!-- eventCapturing basically use partent to child move work -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="grandparent">
+        <div class="parent">
+            <div class="child">
+                <button>click</button>
+            </div>
+        </div>
+    </div>
+    <script>
+        let grandparent = document.querySelector('.grandparent');
+          let parent = document.querySelector('.parent');
+          let child = document.querySelector('.child');
+
+        grandparent.addEventListener("click",()=>{
+            console.log("grandparent")
+        }, true)
+      parent.addEventListener("click" , ()=> {
+        console.log("parent")
+      } , true)
+child.addEventListener("click" , ()=> {
+    console.log("child")
+} , true)
+
+    </script>
+</body>
+</html>
