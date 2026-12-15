@@ -1173,4 +1173,3 @@ function demo() {
 
 demo();
 console.log(x);
-

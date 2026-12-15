@@ -1,4 +1,4 @@
-prototype is a one object to other object refrence to prototype
+// prototype is a one object to other object refrence to prototype
 
 let user = {
 name:"Ankit",

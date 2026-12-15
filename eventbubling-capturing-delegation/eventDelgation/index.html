@@ -7,19 +7,21 @@
     <title>Document</title>
 </head>
 <body>
-    <div class="grandparent">
+    <div id="grandparent">
     <li>Home</li>
     <li>About</li>
     <li>Contact</li>
-    <button>click</button>
     </div>
     <script>
-        let grandparent = document.querySelector(".grandparent")
+        let grandparent = document.querySelector("#grandparent")
         let li = document.querySelectorAll("li")
-
-        grandparent.addEventListener("click" , ()=> {
-            if(li === li) {
-                console.log(li);
+        grandparent.addEventListener("click" , (e)=> {
+            debugger;
+            // target name basically use target on 
+            // tagName is basically use specfic tag name
+            if(e.target.tagName  === "LI") {
+                debugger;
+                console.log(e.target.innerText);
             }
         })
     </script>
