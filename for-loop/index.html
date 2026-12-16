@@ -7,26 +7,26 @@
 </head>
 <body>
     <script>
-function users(value) {
-  let min = null;
-  let max = null;
+// function users(value) {
+//   let min = null;
+//   let max = null;
 
-  for(let i=0;i<value.length;i++) {
-    debugger;
-    if(min < value[i]) {
-      min = value[i]
-      max = value[i+1];
-    }
-    if (min <= max) {
-      debugger;
-      min = value[i];
-    }
-  }
-return min;
-}
-let user = [5,10,20,25];
-let names = users(user);
-console.log(names);
+//   for(let i=0;i<value.length;i++) {
+//     debugger;
+//     if(min < value[i]) {
+//       min = value[i]
+//       max = value[i+1];
+//     }
+//     if (min <= max) {
+//       debugger;
+//       min = value[i];
+//     }
+//   }
+// return min;
+// }
+// let user = [5,10,20,25];
+// let names = users(user);
+// console.log(names);
     // if(arr[i]>secondmax && arr[i]<max) {
 
     //     secondmax = arr[i]
@@ -325,17 +325,20 @@ console.log(names);
 // }
 
 // console.log(missing([0, 7, 2, 6]));
-let uniquevalue = function(arr) {
-    let unique = [];
-for(let i=0;i<arr.length;i++) {
-    debugger;
-  if(arr[i] !== arr[i+1] && arr[i] !== arr[i-1]) {
-unique.push(arr[i])
-  }
-}
-return unique;
-}
-console.log(uniquevalue([1,2,2,3,4,4,5]));
+// let uniquevalue = function(arr) {
+//     let unique = [];
+// for(let i=0;i<arr.length;i++) {
+//     debugger;
+//   if(arr[i] !== arr[i+1] && arr[i] !== arr[i-1]) {
+// unique.push(arr[i])
+//   }
+// }
+// return unique;
+// }
+// console.log(uniquevalue([1,2,2,3,4,4,5]));
+
+
+
     </script>
 </body>
 </html> 

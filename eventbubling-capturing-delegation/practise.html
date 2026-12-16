@@ -6,18 +6,27 @@
     <title>Document</title>
 </head>
 <body>
-<div id="parent">
-    <button id="child"></button>
-</div>
+<div id="menu"></div>
 <script>
-document.querySelector("#parent").addEventListener("click", ()=> {
-console.log("Parent")
-})
-document.querySelector("#child").addEventListener("click" , ()=> {
-console.log("child")
-})
+// document.querySelector("#parent").addEventListener("click", ()=> {
+// console.log("Parent")
+// })
+// document.querySelector("#child").addEventListener("click" , ()=> {
+// console.log("child")
+// })
 
 // output:- child , Parent becuse this is a event bubbling
+
+const menu = document.querySelector('#menu');
+menu.addEventListener("click" , (e)=> {
+    console.log(e.target.textContent)
+})
+
+let inner = document.createElement("li");
+inner.textContent = "Serivces";
+menu.append(inner);
+
+// output:- services , this is eventbubbling
 </script>
 </body>
 </html>

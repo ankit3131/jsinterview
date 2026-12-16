@@ -1131,16 +1131,16 @@
 // }
 // }
 
-for(let i=0;i<=5;i++) {
-  debugger;
-  let count = "";
-  for(let j=1;j<i;j++) {
-    debugger;
-count += j;
-  }
-  console.log(count);
+// for(let i=0;i<=5;i++) {
+//   debugger;
+//   let count = "";
+//   for(let j=1;j<i;j++) {
+//     debugger;
+// count += j;
+//   }
+//   console.log(count);
 
-}
+// }
 
 // ouput:-
 
@@ -1158,18 +1158,27 @@ count += j;
 //  *******
 // *********
 
-var x = 10;
-function demo() {
-  console.log(x);
+// var x = 10;
+// function demo() {
+//   console.log(x);
 
-  var x = 20;
+//   var x = 20;
 
-  function x() {
-    console.log("Function X");
+//   function x() {
+//     console.log("Function X");
+//   }
+
+//   console.log(x);
+// }
+
+// demo();
+// console.log(x);
+
+  const arr = [1, 5,6, 3,1, 2, 3];
+  let logical = false;
+  for(let i=0;i<arr.length;i++) {
+    if(arr[i] === arr[arr.length - i]) {
+      logical = true;
+    }
   }
-
-  console.log(x);
-}
-
-demo();
-console.log(x);
+  console.log(logical)

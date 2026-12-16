@@ -1,0 +1,2 @@
+event.target :- target means which element target work
+event.curentTarget :- curentTarget means which current element event listener
