@@ -429,15 +429,31 @@
 // }
 
 
-for(let i=0;i<5;i++) {
-  debugger;
-  let count = "";
-  for(let j=1;j<=i+1;j++) {
-    debugger;
-count += j;
+// for(let i=0;i<5;i++) {
+//   debugger;
+//   let count = "";
+//   for(let j=1;j<=i+1;j++) {
+//     debugger;
+// count += j;
+//   }
+//   console.log(count);
+// }
+
+  const arr = [1,2,3,4,5]
+  let arr1 = [];
+  let arr2 = [];
+
+  for(let i=0;i<arr.length;i++) {
+    if(i+1 <= 3) {
+        debugger;
+      arr1.push(arr[i])
+    }
+    else {
+        debugger;
+      arr2.push(arr[i])
+    }
   }
-  console.log(count);
-}
+  console.log(...arr2 , ...arr1)
     </script> 
 </body>
 </html>

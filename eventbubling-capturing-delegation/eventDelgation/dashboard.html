@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="users">
+  <div class="user">
+    <span>Rahul</span>
+    <button class="delete-btn">Delete</button>
+  </div>
+
+  <div class="user">
+    <span>Amit</span>
+    <button class="delete-btn">Delete</button>
+  </div>
+
+  <div class="user">
+    <span>Priya</span>
+    <button class="delete-btn">Delete</button>
+  </div>
+</div>
+<script>
+    const users = document.querySelector("#users");
+    users.addEventListener("click" , (e) => {
+        let deleteBtn = e.target.closest(".delete-btn")
+        if(deleteBtn) {
+            const user = deleteBtn.closest(".user")
+            console.log(user.querySelector("span").textContent)
+        }
+    })
+</script>
+</body>
+</html>

@@ -1174,11 +1174,28 @@
 // demo();
 // console.log(x);
 
-  const arr = [1, 5,6, 3,1, 2, 3];
-  let logical = false;
+  // const arr = [1, 5,6, 3,1, 2, 3];
+  // let logical = false;
+  // for(let i=0;i<arr.length;i++) {
+  //   if(arr[i] === arr[arr.length - i]) {
+  //     logical = true;
+  //   }
+  // }
+  // console.log(logical)
+  // output:- false
+
+  const arr = [1,2,3,4,5]
+  let arr1 = [];
+  let arr2 = [];
+
   for(let i=0;i<arr.length;i++) {
-    if(arr[i] === arr[arr.length - i]) {
-      logical = true;
+    if(arr1[i].length <= 3) {
+      arr1.push(arr[i])
+    }
+    else {
+      arr2.push(arr[i])
     }
   }
-  console.log(logical)
+  console.log(...arr2 , ...arr1)
+
+    // // Output: [4, 5, 1, 2, 3]

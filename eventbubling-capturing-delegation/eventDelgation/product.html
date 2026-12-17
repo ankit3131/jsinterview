@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="products">
+  <div class="
+  ">
+    <h3>Laptop</h3>
+    <button class="add-btn">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <h3>Mobile</h3>
+    <button class="add-btn">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <h3>Keyboard</h3>
+    <button class="add-btn">Add to Cart</button>
+  </div>
+</div>
+
+<script>
+        let mainProduct = document.querySelector("#products");
+        mainProduct.addEventListener("click", (e)=> {
+    if(event.target.classList.contains("add-btn")) {
+    console.log("Product added")
+    }
+        })
+</script>
+</body>
+</html>

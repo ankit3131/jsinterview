@@ -1,4 +1,6 @@
 <!-- eventDelgation is one addeventListener and multipale child element access property -->
+ <!-- closest() is a upward to anceset not child to downward  child element-->
+  
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,22 +10,38 @@
 </head>
 <body>
     <div id="grandparent">
+        <p>click here</p>
     <li>Home</li>
     <li>About</li>
     <li>Contact</li>
     </div>
     <script>
-        let grandparent = document.querySelector("#grandparent")
-        let li = document.querySelectorAll("li")
-        grandparent.addEventListener("click" , (e)=> {
-            debugger;
-            // target name basically which element click on element
-            // tagName is basically use specfic tag name
-            if(e.target.tagName  === "LI") {
-                debugger;
-                console.log(e.target.innerText);
-            }
-        })
+        // let grandparent = document.querySelector("#grandparent")
+        // let li = document.querySelectorAll("li")
+        // grandparent.addEventListener("click" , (e)=> {
+        //     debugger;
+        //     // target name basically which element click on element
+        //     // tagName is basically use specfic tag name
+        //     if(e.target.tagName  === "LI") {
+        //         debugger;
+        //         console.log(e.target.innerText);
+        //     }
+        // })
+        // output:- Home , About , Contact
+
+// ------------------------------------------------------------------------------------------
+        
+//         let grandparent = document.querySelector("#grandparent");
+//         let li = document.querySelectorAll("li");
+//         grandparent.addEventListener("click" , (event)=> {
+//             let item = event.target.closest("li");
+// if(item){
+//     console.log(item.textContent)
+// }
+// else {
+//     console.log("no find li")
+// }
+//         })
     </script>
 </body>
 </html>
