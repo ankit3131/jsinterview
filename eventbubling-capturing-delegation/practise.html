@@ -6,7 +6,15 @@
     <title>Document</title>
 </head>
 <body>
-<div id="menu"></div>
+<!-- <div id="parent">
+    <button id="child">Click Me</button>
+</div> -->
+
+<div id="grandparent">
+  <div id="parent">
+    <button id="child">Click Me</button>
+  </div>
+</div>
 <script>
 // document.querySelector("#parent").addEventListener("click", ()=> {
 // console.log("Parent")
@@ -17,16 +25,67 @@
 
 // output:- child , Parent becuse this is a event bubbling
 
-const menu = document.querySelector('#menu');
-menu.addEventListener("click" , (e)=> {
-    console.log(e.target.textContent)
-})
+// const menu = document.querySelector('#menu');
+// menu.addEventListener("click" , (e)=> {
+//     console.log(e.target.textContent)
+// })
 
-let inner = document.createElement("li");
-inner.textContent = "Serivces";
-menu.append(inner);
+// let inner = document.createElement("li");
+// inner.textContent = "Serivces";
+// menu.append(inner);
 
 // output:- services , this is eventbubbling
+
+// let parent = document.querySelector("#parent");
+// let child =  document.querySelector("#child");
+// parent.addEventListener("click" , (event)=> {
+// console.log("parent evnent")
+// })
+
+// child.addEventListener("click" , (event)=> {
+// console.log("child event")
+// event.stopPropagation();
+// })
+
+// output:- "child event"
+
+// let parent = document.querySelector("#parent");
+// let child =  document.querySelector("#child")
+// parent.addEventListener("click" , ()=> {
+//     console.log("parents1")
+// })
+// parent.addEventListener("click" , ()=> {
+//     console.log("Parents2")
+// })
+// child.addEventListener("click" , (event)=> {
+//     console.log("child1")
+//     event.stopPropagation();
+// })
+
+// "Child1" , becuase using stopPropgation() this senrio event bubbling
+
+let parent = document.querySelector("#parent");
+let grandParent = document.querySelector("#grandparent");
+let child = document.querySelector("#child") 
+
+grandParent.addEventListener("click" , ()=> {
+console.log("grandparent")
+}, true)
+
+parent.addEventListener("click", ()=> {
+console.log("parent")
+}, false)
+
+
+child.addEventListener("click" , ()=> {
+    console.log("child")
+}, false)
+
+// output:-
+// grandparent
+// child
+// parent
+
 </script>
 </body>
 </html>
