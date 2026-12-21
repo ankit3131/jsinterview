@@ -1184,18 +1184,67 @@
   // console.log(logical)
   // output:- false
 
-  const arr = [1,2,3,4,5]
-  let arr1 = [];
-  let arr2 = [];
+  // const arr = [1,2,3,4,5]
+  // let arr1 = [];
+  // let arr2 = [];
 
-  for(let i=0;i<arr.length;i++) {
-    if(arr1[i].length <= 3) {
-      arr1.push(arr[i])
-    }
-    else {
-      arr2.push(arr[i])
-    }
-  }
-  console.log(...arr2 , ...arr1)
+  // for(let i=0;i<arr.length;i++) {
+  //   if(arr1[i].length <= 3) {
+  //     arr1.push(arr[i])
+  //   }
+  //   else {
+  //     arr2.push(arr[i])
+  //   }
+  // }
+  // console.log(...arr2 , ...arr1)
 
     // // Output: [4, 5, 1, 2, 3]
+
+//     const arr = [2, 2, 1, 2, 3, 2, 2];
+//   let arr1 = [];
+//     for(let i=0;i<arr.length;i++) {
+// if(arr[i] === arr[i+1] && !arr1.includes(arr[i])) {
+// arr1.push(arr[i])
+// }
+//     }
+//     console.log(arr1);
+// Output: 2
+
+// let arr = [2, 2, 1, 2, 3, 2, 2];
+// let arr1 = [];
+// let count = 0;
+// for(let i=0;i<arr.length;i++) {
+// for(let j=1;j<arr.length;j++) {
+//   if(arr[i] == arr[j]) {
+//     debugger;
+// count++;
+//   }
+//   if(count > arr.length/2 && !arr1.includes(arr[i])) {
+//     arr1.push(arr[i])
+//   }
+// }
+// }
+// console.log(arr1);
+
+// output:- 2
+
+let arr = [1, 2, 3, 4, 6, 8, 4, 5, 1];
+let count = 1;
+let maxCount = 1;
+for (let i = 1; i < arr.length; i++) {
+
+    if (arr[i] > arr[i - 1]) {
+        count++;
+    } else {
+        count = 1;
+    }
+
+    if (count > maxCount) {
+        maxCount = count;
+    }
+}
+
+console.log(maxCount); // 4
+
+// Output: 4
+// Sequence: [2, 3, 4, 5]
