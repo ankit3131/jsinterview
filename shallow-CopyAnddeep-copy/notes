@@ -1,0 +1,45 @@
+// Two data types
+
+// primitve data type and nonprimtive data type
+
+// primitve type:- immutable and can not modify value , Copies by values
+// example:-
+// let a = 20;
+// b = a
+// b= 30
+// console.log(a)
+// console.log(b)
+
+//  output- 10 , 20 
+
+// non-primtive type:- mutable and can be modify value , copies by refrence
+// // example:-
+// let user = {
+//     name:'Ankit',
+//     age:25
+// }
+
+// let user1 = user;
+// user1.name = 'Yas Pal' 
+// console.log(user.name)
+// console.log(user1.name)
+
+// both output:= 'Yas Pal' , becuase call by refrence , same memory use
+
+// const user = {
+//     name:'Ankit',
+//     address:{
+//         cit:'Noida'
+//     }
+
+// }
+// const  copy = {...user}
+
+// copy:address = {
+// city : 'Delhi'
+// }
+
+// console.log(user.address.city)
+// console.log(copy.address.city)
+
+// Ouput:- 'Noida' , 'Delhi'
