@@ -1228,23 +1228,55 @@
 
 // output:- 2
 
-let arr = [1, 2, 3, 4, 6, 8, 4, 5, 1];
-let count = 1;
-let maxCount = 1;
-for (let i = 1; i < arr.length; i++) {
+// let arr = [1, 2, 3, 4, 6, 8, 4, 5, 1];
+// let count = 1;
+// let maxCount = 1;
+// for (let i = 1; i < arr.length; i++) {
 
-    if (arr[i] > arr[i - 1]) {
-        count++;
-    } else {
-        count = 1;
-    }
+//     if (arr[i] > arr[i - 1]) {
+//         count++;
+//     } else {
+//         count = 1;
+//     }
 
-    if (count > maxCount) {
-        maxCount = count;
-    }
-}
+//     if (count > maxCount) {
+//         maxCount = count;
+//     }
+// }
 
-console.log(maxCount); // 4
+// console.log(maxCount); // 4
 
 // Output: 4
 // Sequence: [2, 3, 4, 5]
+
+// let arr = [1, 2, 3, 4, 6, 8, 9];
+// let target = 10;
+
+// let seen = new Set();
+// console.log("seen:::" , seen)
+// let pairs = [];
+
+// for (let i = 0; i < arr.length; i++) {
+//     debugger;
+//   let needed = target - arr[i]; 
+// console.log("needed:::" , needed)
+//   if (seen.has(needed)) {
+//     pairs.push([needed, arr[i]]);
+//   }
+//   seen.add(arr[i]);
+// }
+
+// console.log(pairs); // Output: [, [2, 8], [1, 9] ]
+
+let str = "madam";
+let logic = true;
+let arr = str.split('');
+for(let i=0;i<arr.length;i++) {
+    if(arr[i] === arr.length - i - 1) {
+        debugger;
+        console.log('logic---',logic)
+    }
+}
+// console.log('arr----' , arr)
+// ['m' , 'a' , 'd' , 'a' , 'm']
+// output:- true;

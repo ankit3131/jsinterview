@@ -471,27 +471,71 @@
 // }
 // console.log(arr1);
 
+// let arr = [1, 2, 3, 4, 6, 8, 9];
+// let target = 10;
 
-let arr = [1, 2, 3, 2, 3, 4, 5, 1];
-let count = 1;
-let maxCount = 1;
-// let arr1 = arr.sort((a,b) => (a-b));
-for (let i = 1; i < arr.length; i++) {
+// let seen = new Set();
+// console.log("seen:::" , seen)
+// let pairs = [];
 
-    if (arr[i] > arr[i - 1]) {
-      debugger;
-        count++;
-    } else {
-        count = 1;
+// for (let i = 0; i < arr.length; i++) {
+//     debugger;
+//   let needed = target - arr[i]; 
+// console.log("needed:::" , needed)
+//   if (seen.has(needed)) {
+//     pairs.push([needed, arr[i]]);
+//   }
+//   seen.add(arr[i]);
+// }
+
+// console.log(pairs); 
+
+
+// let arr = [2, 7, 11, 3, 5, 9, 1];
+// let target = 12;
+// let arr1 = [];
+// let seen = new Set();
+// for(let i=0;i<arr.length;i++) {
+//     target = target - arr[i];
+//     if(seen.has(needed)) {
+
+//     }
+//     else {
+//         seen.add(arr[i])
+//     }
+// }
+
+let str = "madak";
+let logic = false;
+let arr = str.split('');
+for(let i=0;i<arr.length;i++) {
+    debugger;
+    if(arr[i] === arr[arr.length - i - 1]) {
+        debugger;
     }
-
-    if (count > maxCount) {
-debugger;
-        maxCount = count;
+    else {
+  console.log('logic---',logic)
+  break;
     }
 }
 
-console.log(maxCount); // 4
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     </script> 
 </body>
 </html>
