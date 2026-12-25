@@ -505,36 +505,37 @@
 //     }
 // }
 
-let str = "madak";
-let logic = false;
-let arr = str.split('');
-for(let i=0;i<arr.length;i++) {
-    debugger;
-    if(arr[i] === arr[arr.length - i - 1]) {
-        debugger;
-    }
-    else {
-  console.log('logic---',logic)
-  break;
-    }
+// let str = "madam";
+// let logic = true;
+// let arr = str.split('');
+// for(let i=0;i<arr.length;i++) {
+//     if(arr[i] === arr[arr.length - i - 1]) {
+//         logic = true;
+//     }
+//     else {
+//         logic = false
+//   break;
+//     }
+// }
+// console.log(logic);
+
+// output:- false
+
+
+let str = "madam";
+let left = 0;
+let right = str.length - 1;
+let logical = true;
+
+while(left < right) {
+  if(str[left] !== str[right]) {
+    logical = false;
+    break;
+  }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+left++;
+right--;
+console.log(logical);
 
     </script> 
 </body>

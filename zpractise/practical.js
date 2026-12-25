@@ -1268,15 +1268,37 @@
 
 // console.log(pairs); // Output: [, [2, 8], [1, 9] ]
 
-let str = "madam";
-let logic = true;
-let arr = str.split('');
-for(let i=0;i<arr.length;i++) {
-    if(arr[i] === arr.length - i - 1) {
-        debugger;
-        console.log('logic---',logic)
-    }
-}
-// console.log('arr----' , arr)
+// palindrome condtion check
+
+// let str = "madam";
+// let logic = true;
+// let arr = str.split('');
+// for(let i=0;i<arr.length;i++) {
+//     if(arr[i] === arr.length - i - 1) {
+//       logic = true;
+//         // console.log('logic---',logic)
+//     }
+//     else {
+//       logic = false;
+//     }
+// }
+// console.log('arr----' , logic)
 // ['m' , 'a' , 'd' , 'a' , 'm']
-// output:- true;
+// output:- false;
+
+// extra and time complexcity o(n);
+
+let str = "madam";
+let left = 0;
+let right = str.length - 1;
+let logical = true;
+
+while(left < right) {
+  if(str[left] !== str[right]) {
+    logical = false;
+    break;
+  }
+}
+left++;
+right--;
+console.log(logical);
