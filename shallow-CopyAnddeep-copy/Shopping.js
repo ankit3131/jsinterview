@@ -19,6 +19,37 @@ const cart = [
   }
 ];
 
+// long code
+// let remove = cart.filter(key  => {
+//   if(key.name !== "Keyboard") {
+// return key 
+// }
+// })
+
+// short code
+let remove = cart.filter(key => key.name !== "Keyboard")
+let final = remove.map((key) => {
+  if(key.name === "Laptop")
+  return {
+...key ,
+quantity:key.quantity + 1
+  }
+  else if(key.name === "Mouse") {
+    return {
+      ...key ,
+price:key.price + 100
+    }
+
+  }
+  return key;
+})
+
+let amount = final.reduce((value , key) => {
+// value = 
+return value + key.price * key.quantity;
+},0)
+console.log(final)
+console.log("final cart amount:" , amount);
 
 // Requirements:
 // 1. Increase Laptop quantity from 1 to 2.
