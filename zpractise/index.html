@@ -474,21 +474,38 @@
 // let arr = [1, 2, 3, 4, 6, 8, 9];
 // let target = 10;
 
-// let seen = new Set();
-// console.log("seen:::" , seen)
+// let seen = new Set();  
+// console.log("seen::" , seen)
 // let pairs = [];
 
 // for (let i = 0; i < arr.length; i++) {
 //     debugger;
 //   let needed = target - arr[i]; 
-// console.log("needed:::" , needed)
+// console.log("needed::" , needed)
 //   if (seen.has(needed)) {
 //     pairs.push([needed, arr[i]]);
 //   }
 //   seen.add(arr[i]);
 // }
 
-// console.log(pairs); 
+// console.log(pairs);
+
+
+// const numbers = [10, 20, 10, 30, 20, 40];
+
+// const seen = new Set();
+
+// const unique = numbers.filter((num) => {
+//   debugger;
+//     if (seen.has(num)) {
+//         return false;
+//     }
+
+//     seen.add(num);
+//     return true;
+// });
+
+// console.log(unique);
 
 
 // let arr = [2, 7, 11, 3, 5, 9, 1];
@@ -522,21 +539,97 @@
 // output:- false
 
 
-let str = "madam";
-let left = 0;
-let right = str.length - 1;
-let logical = true;
+// let str = "madam";
+// let left = 0;
+// let right = str.length - 1;
+// let logical = true;
 
-while(left < right) {
-  if(str[left] !== str[right]) {
-    logical = false;
-    break;
-  }
+// while(left < right) {
+//   if(str[left] !== str[right]) {
+//     logical = false;
+//     break;
+//   }
+// }
+// left++;
+// right--;
+// console.log(logical);
+
+
+// let arr = [1, 3, 4, 7, 10, 12];
+// let target = 15;
+// let arr1 = [];
+// let seen = new Set();
+// for(let i=0;i<arr.length;i++) {
+// let check = target - arr[i];
+// if(seen.has(check)) {
+//     debugger;
+//     arr1.push(check , arr[i]);
+// }
+// else {
+//     seen.add(arr[i]);
+// }
+// }
+// console.log("arr1" , arr1)
+
+// output:-[3,12];
+
+// let arr = [2, 1, 5, 1, 3, 2];
+// let max = 0;
+// for(let i=0;i<arr.length;i++) {
+//     let arr1 = arr[i] + arr[i+1];
+//     if(arr1 > max) {
+// max = arr1;
+//     }
+// }
+// console.log(max);
+// let k = 3;
+
+// output:-9
+
+
+
+// let arr = [2,3,4,1,5,6];
+// let k = 2;
+// let min = Infinity;
+
+// for(let i=0;i<=arr.length-1;i++) {
+//   debugger;
+//   let add = arr[i] + arr[i+1];
+//   if(add < min) {
+//     min = add;
+//   }
+// }
+// console.log("min" , min)
+
+// output:-5
+
+
+
+let str = "abdefabcdefghi";
+let main = str.split("");
+let arr = [];
+let num = 0;
+for(let i=0;i<=main.length;i++) {
+    debugger;
+if (!arr.includes(main[i])) {
+    debugger;
+    arr.push(main[i]);
+} else {
+    debugger;
+    let index = arr.indexOf(main[i]);
+    arr.splice(0, index + 1);
+    arr.push(main[i]);
 }
-left++;
-right--;
-console.log(logical);
 
-    </script> 
+// Update maximum after handling the character
+if (arr.length > num) {
+    debugger;
+    num = arr.length;
+}
+}
+console.log("arr" , num);
+// "abc"
+
+</script> 
 </body>
 </html>

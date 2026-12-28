@@ -1288,17 +1288,78 @@
 
 // extra and time complexcity o(n);
 
-let str = "madam";
-let left = 0;
-let right = str.length - 1;
-let logical = true;
+// let str = "madam";
+// let left = 0;
+// let right = str.length - 1;
+// let logical = true;
 
-while(left < right) {
-  if(str[left] !== str[right]) {
-    logical = false;
-    break;
-  }
+// while(left < right) {
+//   if(str[left] !== str[right]) {
+//     logical = false;
+//     break;
+//   }
+// }
+// left++;
+// right--;
+// console.log(logical);
+
+// let arr = [2, 1, 5, 1, 3, 9];
+// let k = 3;
+// let max = -Infinity;
+// for(let i=0;i<arr.length - k;i++) {
+//     let arr1 = arr[i] + arr[i+1] + arr[i+2];
+//     if(arr1 > max) {
+// max = arr1;
+//     }
+// }
+// console.log(max);
+
+// output:- 9
+
+
+// let arr = [2, 3, 4, 1, 5, 6];
+// let k = 2;
+// let min = [];
+// let output = -Infinity;
+// for(let i=0;i<arr.length-1;i++) {
+//   let add = arr[i] + arr[i+1];
+//   if(add > output) {
+//     min.push(add);
+//   }
+// }
+// let final = Math.min(...min);
+// console.log(final);
+// output:-5
+
+// let arr = [2,3,4,1,5,6];
+// let k = 2;
+// let min = -Infinity;
+
+// for(let i=0;i<=arr.length-1;i++) {
+//   debugger;
+//   let add = arr[i] + arr[i+1];
+//   if(min < add) {
+//     min = add;
+//   }
+// }
+// console.log("min" , min)
+
+
+
+let str = "abdefabcdefghi";
+let main = str.split("");
+let arr = [];
+let num = 0;
+for(let i=0;i<main.length-1;i++) {
+if(!arr.includes(main[i])) {
+    arr.push(main[i])
 }
-left++;
-right--;
-console.log(logical);
+else if(arr.length > num) {
+num = arr.length;
+arr = [];
+}
+else {
+    arr = [];
+}
+}
+console.log("arr" , num);

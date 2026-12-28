@@ -15,18 +15,18 @@ let employees = [{ name: "Ankit" , age:40},
 let output = employes(employees);
 console.log(output)
 
-// output:- ['Ankit','Rahul','Amit']
+// // output:- ['Ankit','Rahul','Amit']
 
-// step:2
-function employes(){
+// // step:2
+// function employes(){
 
-}
-let employees = [{ name: "Ankit" , age:40},
-  { name: "Rahul", age: 30 },
-  { name: "Amit", age: 20 }
-]
+// }
+// let employees = [{ name: "Ankit" , age:40},
+//   { name: "Rahul", age: 30 },
+//   { name: "Amit", age: 20 }
+// ]
 
-let output = employes(employees);
-console.log(output)
+// let output = employes(employees);
+// console.log(output)
 
 // output:- ['Ankit','Rahul','Amit']
