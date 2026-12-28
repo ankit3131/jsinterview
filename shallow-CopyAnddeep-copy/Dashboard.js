@@ -6,10 +6,18 @@ const employees = [
   { id: 5, name: "Neha", department: "HR", salary: 38000 },
   { id: 6, name: "Ankur", department: "IT", salary: 55000 }
 ];
-let arr1 = employees.map(() => {
 
-    
+ let obj = {};
+let arr1 = employees.map((key) => {
+  if(!obj[key.department]) {
+obj[key.department] = []
+}
+
+  obj[key.department].push(key)
+
+return obj;
 })
+console.log("obj--" , obj)
 
 
 // Requirements:
