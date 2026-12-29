@@ -7,26 +7,50 @@ const employees = [
   { id: 6, name: "Ankur", department: "IT", salary: 55000 }
 ];
 
-
+let count = 1;
 let result = employees.reduce((acc , item)  => {
 if(!acc[item.department]) {
-  acc[item.department] = [];
+  acc[item.department] = {
+    totalSalary:0,
+    employeeCount: 0
+  }
 }
+
+acc[item.department].totalSalary += item.salary
+acc[item.department].employeeCount += count;
 return acc;
 }, {})
 console.log(result)
-//  let obj = {};
-// let arr1 = employees.map((key) => {
-//   if(!obj[key.department]) {
-// obj[key.department] = []
+
+
+
+//   obj-- [
+//   IT: [
+//     { id: 1, name: 'Ankit', department: 'IT', salary: 45000 },
+//     { id: 3, name: 'Amit', department: 'IT', salary: 50000 },
+//     { id: 6, name: 'Ankur', department: 'IT', salary: 55000 }
+//   ],
+//   HR: [
+//     { id: 2, name: 'Rahul', department: 'HR', salary: 35000 },
+//     { id: 5, name: 'Neha', department: 'HR', salary: 38000 }
+//   ],
+//   Finance: [ { id: 4, name: 'Priya', department: 'Finance', salary: 40000 } ]
+// ]
+
+
+//   IT: {
+//     totalSalary: 150000,
+//     employeeCount: 3
+//   },
+//   HR: {
+//     totalSalary: 73000,
+//     employeeCount: 2
+//   },
+//   Finance: {
+//     totalSalary: 40000,
+//     employeeCount: 1
+//   }
 // }
-
-//   obj[key.department].push(key)
-
-// return obj;
-// })
-// console.log("obj--" , obj)
-
 
 // Requirements:
 // 1. Group employees by department.
