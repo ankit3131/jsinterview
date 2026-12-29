@@ -7,17 +7,25 @@ const employees = [
   { id: 6, name: "Ankur", department: "IT", salary: 55000 }
 ];
 
- let obj = {};
-let arr1 = employees.map((key) => {
-  if(!obj[key.department]) {
-obj[key.department] = []
+
+let result = employees.reduce((acc , item)  => {
+if(!acc[item.department]) {
+  acc[item.department] = [];
 }
+return acc;
+}, {})
+console.log(result)
+//  let obj = {};
+// let arr1 = employees.map((key) => {
+//   if(!obj[key.department]) {
+// obj[key.department] = []
+// }
 
-  obj[key.department].push(key)
+//   obj[key.department].push(key)
 
-return obj;
-})
-console.log("obj--" , obj)
+// return obj;
+// })
+// console.log("obj--" , obj)
 
 
 // Requirements:
