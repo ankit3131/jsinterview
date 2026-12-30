@@ -45,23 +45,22 @@
 // <!-- // console.log(copy) -->
 
 
-const products = [
-  { id: 101, name: "Laptop", price: 50000 },
-  { id: 102, name: "Mouse", price: 500 },
-  { id: 101, name: "Laptop", price: 50000 },
-  { id: 103, name: "Keyboard", price: 1500 },
-  { id: 102, name: "Mouse", price: 500 },
-  { id: 104, name: "Monitor", price: 12000 }
+const users = [
+  { name: "Ankit", email: "ankit@gmail.com", age: 25 },
+  { name: "", email: "rahul@gmail.com", age: 17 },
+  { name: "Priya", email: "", age: 22 },
+  { name: "Amit", email: "amit@gmail.com", age: 30 }
 ];
-let arr1 = [];
-let filter = products.filter((key) => {
-    debugger;
-    if(key.id !== key.id.includes(arr1)) {
-arr1.push(key);
+
+let validation = users.filter((key) => {
+    let obj = {};
+    if(key.name !== '' && key.email !== '' && key.age >=18) {
+        debugger;
+    obj = key
+    return obj;
     }
-    return arr1;
 })
-console.log(arr1);
+console.log(validation);
     </script>
 </body>
 </html>
