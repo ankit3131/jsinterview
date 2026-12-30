@@ -7,7 +7,7 @@ const products = [
   { id: 104, name: "Monitor", price: 12000 }
 ];
 const seenIds = new Set();
-let arr = products.filter((key) => {
+let arr = products.filter((key) => {  
 if(seenIds.has(key.id)) {
 return false
 }
