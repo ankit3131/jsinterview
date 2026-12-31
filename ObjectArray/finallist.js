@@ -37,7 +37,7 @@ const company = [
 let main = company.map((user) => {
     return user;
 })
-// console.log(main);
+console.log(main);
 
 let departments = main.filter((main) => {
     if(main.department === "IT") {
