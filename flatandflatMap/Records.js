@@ -22,15 +22,31 @@ const departments = [
     }
 ];
 
+//// fltMap use
+let employee = departments.flatMap((key) => {
+    return key.employees;
+})
+console.log("employee" , employee);
 
-// senrio:-2
-
-let salary = departments.map((key)=> {
-}).employees.filter((key) => {
-    return key.salary >= 30000
+/// greator then salary 
+let salary = employee.filter((key) => {
+    return key.salary >= 40000
 })
 
-console.log("salary" , salary)
+// total salary use
+let totalSalary = employee.reduce((accum , key) => {
+return accum + key.salary;
+},0)
+console.log("salary" , totalSalary)
+
+// uppercase on map
+let uppercase = employee.map((key) => {
+    return {
+        ...key , 
+        name:key.name.toUpperCase()
+    }
+})
+console.log("uppercase" , uppercase)
 // Requirements
 // 1. Create one array containing all employee names from every department.
 // 2. Find employees whose salary is greater than ₹40,000.
