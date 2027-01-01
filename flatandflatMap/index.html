@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const orders = [
+    {
+        id: 101,
+        status: "Delivered",
+        amount: 2500,
+        products: ["Mouse", "Keyboard"]
+    },
+    {
+        id: 102,
+        status: "Pending",
+        amount: 5000,
+        products: ["Mobile", "Charger"]
+    },
+    {
+        id: 103,
+        status: "Delivered",
+        amount: 3000,
+        products: ["Laptop", "Mouse"]
+    },
+    {
+        id: 104,
+        status: "Cancelled",
+        amount: 1500,
+        products: ["Headphones"]
+    }
+];
+
+    let product = orders.flatMap((key) => {
+        return  key.products;
+        
+    })
+
+console.log("product" , product);
+
+let delivered = orders.filter((key) => {
+    return key.status === "Delivered"
+})
+
+console.log("delivered" , delivered);
+
+let totalAmount = delivered.reduce((accum , key) => {
+return accum + key.amount;
+},0)
+
+console.log("totalAmount" , totalAmount);
+
+
+let products = product.include("Mobile")
+console.log(products);
+// let products = product.filter((items) => {
+// if(items === 'Mobile') {
+// orders.filter((key) => {
+//     return key.id;
+// })
+// }
+// })
+console.log("products--" , products);
+    </script>
+</body>
+</html> 

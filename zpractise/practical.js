@@ -1346,20 +1346,30 @@
 
 
 
-let str = "abdefabcdefghi";
-let main = str.split("");
-let arr = [];
-let num = 0;
-for(let i=0;i<main.length-1;i++) {
-if(!arr.includes(main[i])) {
-    arr.push(main[i])
+// let str = "abdefabcdefghi";
+// let main = str.split("");
+// let arr = [];
+// let num = 0;
+// for(let i=0;i<main.length-1;i++) {
+// if(!arr.includes(main[i])) {
+//     arr.push(main[i])
+// }
+// else if(arr.length > num) {
+// num = arr.length;
+// arr = [];
+// }
+// else {
+//     arr = [];
+// }
+// }
+// console.log("arr" , num);
+
+
+let arr = [2, 3, 4, 1, 5, 6];
+let k = 2;
+let minSum = [];
+for(let i=0;i<arr.length;i++) {
+
 }
-else if(arr.length > num) {
-num = arr.length;
-arr = [];
-}
-else {
-    arr = [];
-}
-}
-console.log("arr" , num);
+// console.log("")
+// output:-5
